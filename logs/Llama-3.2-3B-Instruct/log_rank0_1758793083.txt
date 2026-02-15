@@ -1,0 +1,31 @@
+[2025-09-25 17:38:03 kivi-q] (main.py 26): INFO Namespace(model_name_or_path='meta-llama/Llama-3.2-3B-Instruct', cached_datasets='./cached_datasets', log_dir='./logs/Llama-3.2-3B-Instruct', wquant=False, wbits=4, abits=9, w_group_size=128, a_group_size=128, deactive_amp=False, aug_loss=False, epochs=0, calibration_dataset='wikitext2', calibration_samples=128, calibration_batch_size=1, calibration_seed=2, w_resume='./saved_parameters/Llama-3.2-3b-instruct-woquant/kivi_parameters.pth', weight_decay=0.0, lwc=True, lwc_lr=0.01, longbench=True, longbench_e=False)
+[2025-09-25 17:38:23 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 0 ===
+[2025-09-25 17:38:23 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 1 ===
+[2025-09-25 17:38:24 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 2 ===
+[2025-09-25 17:38:24 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 3 ===
+[2025-09-25 17:38:24 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 4 ===
+[2025-09-25 17:38:25 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 5 ===
+[2025-09-25 17:38:25 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 6 ===
+[2025-09-25 17:38:25 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 7 ===
+[2025-09-25 17:38:26 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 8 ===
+[2025-09-25 17:38:26 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 9 ===
+[2025-09-25 17:38:26 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 10 ===
+[2025-09-25 17:38:27 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 11 ===
+[2025-09-25 17:38:27 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 12 ===
+[2025-09-25 17:38:27 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 13 ===
+[2025-09-25 17:38:28 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 14 ===
+[2025-09-25 17:38:28 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 15 ===
+[2025-09-25 17:38:29 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 16 ===
+[2025-09-25 17:38:29 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 17 ===
+[2025-09-25 17:38:29 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 18 ===
+[2025-09-25 17:38:30 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 19 ===
+[2025-09-25 17:38:30 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 20 ===
+[2025-09-25 17:38:30 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 21 ===
+[2025-09-25 17:38:31 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 22 ===
+[2025-09-25 17:38:31 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 23 ===
+[2025-09-25 17:38:32 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 24 ===
+[2025-09-25 17:38:32 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 25 ===
+[2025-09-25 17:38:33 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 26 ===
+[2025-09-25 17:38:33 kivi-q] (kiviquant.py 119): INFO === Start quantize layer 27 ===
+[2025-09-25 17:44:28 kivi-q] (eval_longbench.py 98): INFO longbench evaluation scores
+: {'multifieldqa_en': 46.53, 'triviaqa': 86.94}

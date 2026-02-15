@@ -1,0 +1,11 @@
+{
+    "2wikimqa": 23.35,
+    "repobench-p": 37.42,
+    "hotpotqa": 26.17,
+    "trec": 53.5,
+    "multi_news": 10.28,
+    "multifieldqa_en": 35.78,
+    "qasper": 11.93,
+    "qmsum": 18.24,
+    "triviaqa": 68.45
+}

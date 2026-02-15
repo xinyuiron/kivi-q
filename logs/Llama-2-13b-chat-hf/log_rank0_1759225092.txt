@@ -1,0 +1,43 @@
+[2025-09-30 17:38:12 kivi-q] (main.py 26): INFO Namespace(model_name_or_path='meta-llama/Llama-2-13b-chat-hf', cached_datasets='./cached_datasets', log_dir='./logs/Llama-2-13b-chat-hf', wquant=False, wbits=4, abits=9, w_group_size=128, a_group_size=64, deactive_amp=False, aug_loss=False, epochs=0, calibration_dataset='wikitext2', calibration_samples=128, calibration_batch_size=1, calibration_seed=2, w_resume=None, weight_decay=0.0, lwc=False, lwc_lr=0.01, longbench=False, longbench_e=False)
+[2025-09-30 17:38:14 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 0's weight ===
+[2025-09-30 17:38:17 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 1's weight ===
+[2025-09-30 17:38:19 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 2's weight ===
+[2025-09-30 17:38:21 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 3's weight ===
+[2025-09-30 17:38:23 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 4's weight ===
+[2025-09-30 17:38:26 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 5's weight ===
+[2025-09-30 17:38:28 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 6's weight ===
+[2025-09-30 17:38:29 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 7's weight ===
+[2025-09-30 17:38:31 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 8's weight ===
+[2025-09-30 17:38:32 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 9's weight ===
+[2025-09-30 17:38:34 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 10's weight ===
+[2025-09-30 17:38:36 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 11's weight ===
+[2025-09-30 17:38:39 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 12's weight ===
+[2025-09-30 17:38:41 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 13's weight ===
+[2025-09-30 17:38:44 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 14's weight ===
+[2025-09-30 17:38:48 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 15's weight ===
+[2025-09-30 17:38:50 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 16's weight ===
+[2025-09-30 17:38:52 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 17's weight ===
+[2025-09-30 17:38:56 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 18's weight ===
+[2025-09-30 17:38:58 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 19's weight ===
+[2025-09-30 17:39:02 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 20's weight ===
+[2025-09-30 17:39:03 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 21's weight ===
+[2025-09-30 17:39:05 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 22's weight ===
+[2025-09-30 17:39:07 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 23's weight ===
+[2025-09-30 17:39:08 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 24's weight ===
+[2025-09-30 17:39:10 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 25's weight ===
+[2025-09-30 17:39:12 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 26's weight ===
+[2025-09-30 17:39:14 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 27's weight ===
+[2025-09-30 17:39:16 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 28's weight ===
+[2025-09-30 17:39:18 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 29's weight ===
+[2025-09-30 17:39:19 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 30's weight ===
+[2025-09-30 17:39:21 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 31's weight ===
+[2025-09-30 17:39:22 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 32's weight ===
+[2025-09-30 17:39:23 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 33's weight ===
+[2025-09-30 17:39:24 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 34's weight ===
+[2025-09-30 17:39:26 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 35's weight ===
+[2025-09-30 17:39:27 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 36's weight ===
+[2025-09-30 17:39:29 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 37's weight ===
+[2025-09-30 17:39:30 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 38's weight ===
+[2025-09-30 17:39:33 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 39's weight ===
+[2025-09-30 17:57:30 kivi-q] (eval_longbench.py 98): INFO longbench evaluation scores
+: {'multifieldqa_en': 12.51, 'triviaqa': 85.6}

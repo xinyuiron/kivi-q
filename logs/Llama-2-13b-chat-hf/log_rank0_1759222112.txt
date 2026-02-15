@@ -1,0 +1,9 @@
+[2025-09-30 16:48:32 kivi-q] (main.py 26): INFO Namespace(model_name_or_path='meta-llama/Llama-2-13b-chat-hf', cached_datasets='./cached_datasets', log_dir='./logs/Llama-2-13b-chat-hf', wquant=False, wbits=4, abits=9, w_group_size=128, a_group_size=64, deactive_amp=False, aug_loss=False, epochs=0, calibration_dataset='wikitext2', calibration_samples=128, calibration_batch_size=1, calibration_seed=2, w_resume=None, weight_decay=0.0, lwc=False, lwc_lr=0.01, longbench=False, longbench_e=False)
+[2025-09-30 16:48:34 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 0's weight ===
+[2025-09-30 16:48:37 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 1's weight ===
+[2025-09-30 16:48:39 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 2's weight ===
+[2025-09-30 16:48:43 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 3's weight ===
+[2025-09-30 16:48:46 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 4's weight ===
+[2025-09-30 16:48:48 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 5's weight ===
+[2025-09-30 16:48:51 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 6's weight ===
+[2025-09-30 16:48:55 kivi-q] (kiviquant.py 34): INFO === Start quantize layer 7's weight ===
